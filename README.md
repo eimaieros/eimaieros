@@ -1,27 +1,27 @@
 ## Rodrigo Figueiredo
 
-Fullstack web developer in Lisbon. My production years are in **JavaScript and PHP**; I also work in **TypeScript, React** and **Python (FastAPI)**.
+Fullstack web developer in Lisbon, open to relocation. Most of my production work is JavaScript and PHP; I also build in TypeScript, React and Python (FastAPI, Django).
 
-Most recently Tech Manager & Fullstack Developer at **Rock in Rio Lisboa**, where I developed, redesigned and maintained the festival's official website — a custom JavaScript/PHP platform that served 1.9M users and 18M tracked events through the 2026 edition, with no downtime across the festival.
+This year I was Tech Manager and Fullstack Developer at **Rock in Rio Lisboa**. I rebuilt and ran the festival's official site, a custom JavaScript/PHP platform that served 1.9M users and 18M tracked events through the 2026 edition without going down. Since 2020 I've also freelanced; the main client is NH Concierge Services, for whom I build nhcs.pt and the Digital Concierge app in React Native.
 
-### What I publish here
+### What's here
 
-**[framebudget](https://github.com/eimaieros/framebudget)** — a runtime frame budget for animated websites. It measures real frame timing in production and turns the animation down before the user feels the stutter. Percentile-based rather than mean-based, because nobody perceives an average. 61 tests, 12.6 KB minified, zero dependencies.
+**[cadence](https://github.com/eimaieros/cadence)** is a practice interviewer that answers back. FastAPI, PostgreSQL with pgvector, Next.js. Questions stream in token by token over SSE, the model can only call tools bound to the session on the server, and retrieval over the job description is measured with recall@k and MRR in CI. 239 tests, and the backend ones run on a real PostgreSQL.
 
-**[glaze](https://github.com/eimaieros/glaze)** — GPU effects over the DOM you already have. WebGPU, scroll-driven, and it never removes your content: the texture is uploaded before the element is hidden, and every failure path leaves the original page untouched. 94 tests, 17.5 KB minified, zero dependencies.
+**[cadence-mcp](https://github.com/eimaieros/cadence-mcp)** lets an AI assistant run a cadence interview over MCP, and asks a person before anything costly or irreversible. 71 tests.
 
-**[cadence](https://github.com/eimaieros/cadence)** — a technical interview simulator. FastAPI, PostgreSQL 16 with pgvector and Next.js, with answers streamed token by token over SSE, an interviewer that calls tools bound to the session on the server, and retrieval over the job description you paste in, measured with recall@k and MRR in CI. 236 tests; the 177 backend ones run against a real PostgreSQL, because the schema uses JSONB and native enums and a SQLite suite would pass while production broke.
+**[boxoffice](https://github.com/eimaieros/boxoffice)** is a ticketing backend in Django that can't oversell: basket holds that expire on their own (`FOR UPDATE SKIP LOCKED`), checkout with an `Idempotency-Key`, signed payment webhooks, and a `CHECK` constraint as the last line of defence. 94 tests, races included, on real threads.
 
-**[cadence-mcp](https://github.com/eimaieros/cadence-mcp)** — an MCP server that lets an AI assistant run a cadence interview: start it, ask, answer and score, with a human confirmation before anything costly or irreversible. The interviewer's tool-call audit comes back to the assistant as records, never as instructions. 71 tests, types checked with `tsc --strict`.
+**[framebudget](https://github.com/eimaieros/framebudget)** measures frame timing on a live page and turns the animation down before the stutter shows. It works in percentiles, not averages, and tells a 30 Hz display from a page that can't keep up. 70 tests, 14.2 KB, no dependencies.
 
-**[boxoffice](https://github.com/eimaieros/boxoffice)** — a ticket-sales backend in Django and PostgreSQL. Tickets in a basket go back on sale by themselves through a Celery task that uses `FOR UPDATE SKIP LOCKED`; checkout takes an `Idempotency-Key`, so a retry or a double click makes one order; stock only moves inside a conditional `UPDATE`, with a `CHECK` constraint as the backstop. Orders are paid by signed webhooks from a stand-in payment provider, applied once, and checked with the provider before they expire in case a webhook got lost. 94 tests against a real PostgreSQL, including races run on real threads.
+**[glaze](https://github.com/eimaieros/glaze)** puts WebGPU effects over the DOM you already have, and every failure path leaves the page as it was. 94 tests, 17.5 KB, no dependencies.
 
-**[portfolio](https://github.com/eimaieros/portfolio)** — the source of [rodrigofigueiredo.dev](https://rodrigofigueiredo.dev). One HTML file, no framework, WebGL background on Three.js. A verification pipeline runs the page in jsdom with and without WebGL, audits accessibility and SEO, and blocks the build on regression.
+**[portfolio](https://github.com/eimaieros/portfolio)** is the source of [rodrigofigueiredo.dev](https://rodrigofigueiredo.dev): Astro and TypeScript, a WebGL2 terrain that framebudget turns down on slow devices, and live demos of the projects above.
 
-**Tamagotchi** and **Personal-Finance-Tracking-App** are from February 2025 and stay up on purpose. The August 2026 commits on both are the interesting part: what I would do differently, done rather than described.
+**Tamagotchi** and **Personal-Finance-Tracking-App** are from February 2025 and stay up on purpose. The August 2026 commits on both show what I'd now do differently.
 
 ### Elsewhere
 
 [rodrigofigueiredo.dev](https://rodrigofigueiredo.dev) · [LinkedIn](https://www.linkedin.com/in/rodrigomvfigueiredo) · eimaieros@gmail.com
 
-Lisbon, Portugal · EU citizen, no visa needed to work anywhere in the EU.
+EU citizen, free to work anywhere in the EU.
