@@ -8,7 +8,7 @@ This year I was Tech Manager and Fullstack Developer at **Rock in Rio Lisboa**. 
 
 **[cadence](https://github.com/eimaieros/cadence)** is a practice interviewer that answers back. FastAPI, PostgreSQL with pgvector, Next.js. Questions stream in token by token over SSE, the model can only call tools bound to the session on the server, and retrieval over the job description is measured with recall@k and MRR in CI. 239 tests, and the backend ones run on a real PostgreSQL.
 
-**[cadence-mcp](https://github.com/eimaieros/cadence-mcp)** lets an AI assistant run a cadence interview over MCP, and asks a person before anything costly or irreversible. 71 tests.
+**[cadence-mcp](https://github.com/eimaieros/cadence-mcp)** lets an AI assistant run a cadence interview over MCP, and asks a person before anything costly or irreversible. It speaks the stateless 2026-07-28 protocol and the older one from the same code. 73 tests.
 
 **[boxoffice](https://github.com/eimaieros/boxoffice)** is a ticketing backend in Django that can't oversell: basket holds that expire on their own (`FOR UPDATE SKIP LOCKED`), checkout with an `Idempotency-Key`, signed payment webhooks, and a `CHECK` constraint as the last line of defence. 94 tests, races included, on real threads.
 
