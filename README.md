@@ -12,6 +12,8 @@ This year I was Tech Manager and Fullstack Developer at **Rock in Rio Lisboa**. 
 
 **[boxoffice](https://github.com/eimaieros/boxoffice)** is a ticketing backend in Django that can't oversell: basket holds that expire on their own (`FOR UPDATE SKIP LOCKED`), checkout with an `Idempotency-Key`, signed payment webhooks, and a `CHECK` constraint as the last line of defence. With 64 simulated buyers at once it went from 122 to 553 holds a second, after measuring what gave out first, and CI replaces every pod in the middle of a sale without a buyer seeing an error. 96 tests, races included, on real threads.
 
+**[showreport](https://github.com/eimaieros/showreport)** is a flight recorder for stage-lighting networks. It listens to sACN and Art-Net all night, keeps every level of every channel, and writes down what went wrong, and when, in plain words. TypeScript on both sides, and the [demo](https://rodrigofigueiredo.dev/showreport/) is the recorder itself running in your browser. 77 tests; one of them kills it in the middle of a show.
+
 **[framebudget](https://github.com/eimaieros/framebudget)** measures frame timing on a live page and turns the animation down before the stutter shows. It works in percentiles, not averages, and tells a 30 Hz display from a page that can't keep up. 70 tests, 14.2 KB, no dependencies.
 
 **[glaze](https://github.com/eimaieros/glaze)** puts WebGPU effects over the DOM you already have, and every failure path leaves the page as it was. 94 tests, 17.5 KB, no dependencies.
