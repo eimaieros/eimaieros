@@ -1,6 +1,6 @@
 ## Rodrigo Figueiredo
 
-Fullstack web developer in Lisbon, open to relocation. Most of my production work is JavaScript and PHP; I also build in TypeScript, React and Python (FastAPI, Django).
+Fullstack web developer, open to relocation. Most of my production work is JavaScript and PHP; I also build in TypeScript, React and Python (FastAPI, Django).
 
 This year I was Tech Manager and Fullstack Developer at **Rock in Rio Lisboa**. I rebuilt and ran the festival's official site, a custom JavaScript/PHP platform that served 1.9M users and 18M tracked events through the 2026 edition without going down. Since 2020 I've also freelanced; the main client is NH Concierge Services, for whom I build nhcs.pt and the Digital Concierge app in React Native.
 
