@@ -18,7 +18,7 @@ This year I was Tech Manager and Fullstack Developer at **Rock in Rio Lisboa**. 
 
 **[glaze](https://github.com/eimaieros/glaze)** puts WebGPU effects over the DOM you already have, and every failure path leaves the page as it was. 94 tests, 17.5 KB, no dependencies.
 
-**[portfolio](https://github.com/eimaieros/portfolio)** is the source of [rodrigofigueiredo.dev](https://rodrigofigueiredo.dev): Astro and TypeScript, a WebGL2 terrain that framebudget turns down on slow devices, and live demos of the projects above.
+**[rodrigofigueiredo.dev](https://rodrigofigueiredo.dev)** is the site that shows them running: Astro and TypeScript, a WebGL2 terrain that framebudget turns down on slow devices, and live demos of the projects above. Its code is private.
 
 **Tamagotchi** and **Personal-Finance-Tracking-App** are from February 2025 and stay up on purpose. The August 2026 commits on both show what I'd now do differently.
 
