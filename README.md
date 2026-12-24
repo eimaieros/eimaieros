@@ -1,29 +1,29 @@
 ## Rodrigo Figueiredo
 
-Fullstack web developer, open to relocation. Most of my production work is JavaScript and PHP; I also build in TypeScript, React and Python (FastAPI, Django).
+Fullstack web developer, EU citizen, open to relocation. In production I've mostly worked in JavaScript and PHP. What I build here is TypeScript, React and Python.
 
-This year I was Tech Manager and Fullstack Developer at **Rock in Rio Lisboa**. I rebuilt and ran the festival's official site, a custom JavaScript/PHP platform that served 1.9M users and 18M tracked events through the 2026 edition without going down. Since 2020 I've also freelanced; the main client is NH Concierge Services, for whom I build nhcs.pt and the Digital Concierge app in React Native.
+In 2026 I was Tech Manager and Fullstack Developer at **Rock in Rio Lisboa**. I rebuilt and ran the festival's website, a custom JavaScript and PHP platform, through the whole edition: 1.9M users, 18M tracked events, no downtime during the festival. Since 2020 I've also built for NH Concierge Services, from [nhcs.pt](https://nhcs.pt) to a React Native app for the whole trip.
 
-### What's here
+[![Six screens: my site, an interview in cadence, a refused ticket in boxoffice, a night in showreport, frames in framebudget and a warped picture in glaze](.github/projects.webp)](https://rodrigofigueiredo.dev)
 
-**[cadence](https://github.com/eimaieros/cadence)** is a practice interviewer that answers back. FastAPI, PostgreSQL with pgvector, Next.js. Questions stream in token by token over SSE, the model can only call tools bound to the session on the server, and retrieval over the job description is measured with recall@k and MRR in CI. 239 tests, and the backend ones run on a real PostgreSQL.
+**[cadence](https://github.com/eimaieros/cadence)** ([try it](https://rodrigofigueiredo.dev/cadence/))<br>
+Practice interviews that answer back. It follows up on what you said, asks for the number you left out, and quotes you on the scorecard. FastAPI, PostgreSQL with pgvector, Next.js.
 
-**[cadence-mcp](https://github.com/eimaieros/cadence-mcp)** lets an AI assistant run a cadence interview over MCP, and asks a person before anything costly or irreversible. It speaks the stateless 2026-07-28 protocol and the older one from the same code. 73 tests.
+**[cadence-mcp](https://github.com/eimaieros/cadence-mcp)**<br>
+The same interview inside Claude, or any other MCP client. The scorecard comes up as a card in the chat, and what can't be undone waits for a person to say yes.
 
-**[boxoffice](https://github.com/eimaieros/boxoffice)** is a ticketing backend in Django that can't oversell: basket holds that expire on their own (`FOR UPDATE SKIP LOCKED`), checkout with an `Idempotency-Key`, signed payment webhooks, and a `CHECK` constraint as the last line of defence. With 64 simulated buyers at once it went from 122 to 553 holds a second, after measuring what gave out first, and CI replaces every pod in the middle of a sale without a buyer seeing an error. 96 tests, races included, on real threads.
+**[boxoffice](https://github.com/eimaieros/boxoffice)**<br>
+Ticket sales that can't oversell, in Django and PostgreSQL. With 64 buyers at once it went from 122 to 553 holds a second, after measuring what gave out first, and CI replaces every pod in the middle of a sale.
 
-**[showreport](https://github.com/eimaieros/showreport)** is a flight recorder for stage-lighting networks. It listens to sACN and Art-Net all night, keeps every level of every channel, and writes down what went wrong, and when, in plain words. TypeScript on both sides, and the [demo](https://rodrigofigueiredo.dev/showreport/) is the recorder itself running in your browser. 77 tests; one of them kills it in the middle of a show.
+**[showreport](https://github.com/eimaieros/showreport)** ([try it](https://rodrigofigueiredo.dev/showreport/))<br>
+A flight recorder for stage-lighting networks. It listens to sACN and Art-Net all night and writes down what went wrong, and when, in plain words. TypeScript, no dependencies.
 
-**[framebudget](https://github.com/eimaieros/framebudget)** measures frame timing on a live page and turns the animation down before the stutter shows. It works in percentiles, not averages, and tells a 30 Hz display from a page that can't keep up. 70 tests, 14.2 KB, no dependencies.
+**[framebudget](https://github.com/eimaieros/framebudget)** ([try it](https://rodrigofigueiredo.dev/framebudget/))<br>
+Animation that turns itself down when a device can't keep up, and says whether the CPU or the GPU was holding it back. Under 5 KB, no dependencies.
 
-**[glaze](https://github.com/eimaieros/glaze)** puts WebGPU effects over the DOM you already have, and every failure path leaves the page as it was. 94 tests, 17.5 KB, no dependencies.
+**[glaze](https://github.com/eimaieros/glaze)** ([try it](https://rodrigofigueiredo.dev/glaze/))<br>
+WebGPU effects on the images and text a page already has. The canvas is only there while something moves. Under 9 KB, no dependencies.
 
-**[rodrigofigueiredo.dev](https://rodrigofigueiredo.dev)** is the site that shows them running: Astro and TypeScript, a WebGL2 terrain that framebudget turns down on slow devices, and live demos of the projects above. Its code is private.
-
-**Tamagotchi** and **Personal-Finance-Tracking-App** are from February 2025 and stay up on purpose. The August 2026 commits on both show what I'd now do differently.
-
-### Elsewhere
+[Tamagotchi](https://github.com/eimaieros/Tamagotchi) and [Personal-Finance-Tracking-App](https://github.com/eimaieros/Personal-Finance-Tracking-App) are from February 2025. They stay, repaired, with the first version still in the history.
 
 [rodrigofigueiredo.dev](https://rodrigofigueiredo.dev) · [LinkedIn](https://www.linkedin.com/in/rodrigomvfigueiredo) · eimaieros@gmail.com
-
-EU citizen, free to work anywhere in the EU.
