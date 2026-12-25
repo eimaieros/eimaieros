@@ -2,7 +2,7 @@
 
 Fullstack web developer, EU citizen, open to relocation. In production I've mostly worked in JavaScript and PHP. What I build here is TypeScript, React and Python.
 
-In 2026 I was Tech Manager and Fullstack Developer at **Rock in Rio Lisboa**. I rebuilt and ran the festival's website, a custom JavaScript and PHP platform, through the whole edition: 1.9M users, 18M tracked events, no downtime during the festival. Since 2020 I've also built for NH Concierge Services, from [nhcs.pt](https://nhcs.pt) to a React Native app for the whole trip.
+In 2026 I was Tech Manager and Fullstack Developer at **Rock in Rio Lisboa**. I redesigned and ran the festival's website, a custom JavaScript and PHP platform, through the whole edition: 1.9M users, 18M tracked events, no downtime during the festival. Since 2020 I've also built for NH Concierge Services, from [nhcs.pt](https://nhcs.pt) to a React Native app for the whole trip.
 
 [![Six screens: my site, an interview in cadence, a refused ticket in boxoffice, a night in showreport, frames in framebudget and a warped picture in glaze](.github/projects.webp)](https://rodrigofigueiredo.dev)
 
